@@ -1,2 +1,0 @@
-# KNIME
-# Molecular Docking
